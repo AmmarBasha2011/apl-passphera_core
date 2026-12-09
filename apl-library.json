@@ -1,20 +1,20 @@
 {
-  "name": "passphera_core",
-  "package": "passphera-core",
-  "version": "1.0.0",
-  "title": "مكتبة passphera_core — مكتبة passphera_core للغة APL للغة APL",
-  "description": "مكتبة passphera_core للغة APL. كلمات عربية للغة APL تلف حزمة passphera_core.",
-  "entry": "passphera_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "passphera-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "passphera_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-passphera_core"
+ "name": "passphera_core",
+ "package": "passphera-core",
+ "version": "1.0.0",
+ "title": "مكتبة passphera_core للغة APL",
+ "description": "مكتبة passphera_core للغة APL. كلمات عربية للغة APL تلف حزمة passphera_core.",
+ "entry": "passphera_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "passphera-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "passphera_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-passphera_core"
 }
